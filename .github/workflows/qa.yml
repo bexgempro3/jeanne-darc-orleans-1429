@@ -48,7 +48,7 @@ jobs:
           node scripts/still.mjs . 2.0 15.6 55.6 97.0 --size 1280x720 --angle swiftshader --out out/lookdev
           node scripts/still.mjs . --count 9 --size 1280x720 --scale 0.5 --angle swiftshader --sheet out/qa/contact-scenes.jpg
           node scripts/still.mjs . --range 96.0:98.2:0.44 --size 1280x720 --scale 0.5 --angle swiftshader --sheet out/qa/contact-motion.jpg
-          node scripts/still.mjs . 3.5 15.6 89.8 112.0 --size 1280x720 --scale 0.75 --angle swiftshader --sheet style-ref.jpg
+          node scripts/still.mjs . 3.5 15.6 90.6 112.0 --size 1280x720 --scale 0.75 --angle swiftshader --sheet style-ref.jpg
 
       - name: Upload QA artifacts
         uses: actions/upload-artifact@v4

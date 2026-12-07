@@ -63,7 +63,7 @@ const fillLight = new THREE.DirectionalLight(0xaac4e8, 0.72);
 fillLight.position.set(-40, 28, -36);
 scene.add(fillLight);
 
-const fireLight = new THREE.PointLight(0xff7d22, 0.0, 28, 1.6);
+const fireLight = new THREE.PointLight(0xffaa44, 0.0, 26, 1.5);
 scene.add(fireLight);
 
 // Atomic WebGL HUD overlay scene (avoids dual-canvas compositor stale-buffer artifacts)
@@ -174,9 +174,9 @@ window.render = function render(t) {
   const { firePos, fireIntensity } = props.update(sec);
   loire.update(sec, firePos, fireIntensity);
 
-  // Dynamic fire light under collapsing drawbridge in S7
+  // Dynamic fire light under collapsing drawbridge in S7 (kept restrained so charred wood grain stays crisp)
   fireLight.position.set(firePos.x, firePos.y + 1.4, firePos.z);
-  fireLight.intensity = fireIntensity * 18.0 * (0.9 + 0.1 * Math.sin(sec * 17.0));
+  fireLight.intensity = fireIntensity * 4.2 * (0.9 + 0.1 * Math.sin(sec * 17.0));
 
   // 3. Camera & render (with atomic HUD overlay composite)
   updateCamera(camera, sec);

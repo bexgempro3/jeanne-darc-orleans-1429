@@ -485,7 +485,8 @@ export function createBattalions(tex) {
       let bob = 0;
 
       if (t < 29.2) {
-        x = s.laneX * 2.4;
+        // Keep French staging ranks to the left (-X) and behind Jeanne so S2 hero portrait stays completely unobstructed
+        x = -5.5 + s.laneX * 1.4;
         z = 44.5 + s.rankZ * 1.4;
         bob = Math.abs(Math.sin(t * 2 + s.phase)) * 0.02;
       } else if (t < 44.5) {
