@@ -72,11 +72,11 @@ export function updateCamera(camera, t) {
     setLerpVec(_look, 1.4, 3.6, 37.5, 1.5, 3.7, 38.5, u);
     fov = 36;
   } else if (t < 21.3) {
-    // S2b: Elevated follow of ultimatum arrow soaring OVER ditch to top rim of English palisade
+    // S2b: Wide elevated arc over the ditch showing ultimatum arrow flying to top of palisade
     const u = easeOut((t - 17.9) / 3.4);
-    setLerpVec(_pos, 4.4, 5.4, 42.0, -2.6, 8.2, 34.8, u);
-    setLerpVec(_look, 1.0, 5.2, 37.5, 0.0, 6.2, 32.3, u);
-    fov = lerp(36, 33, u);
+    setLerpVec(_pos, 5.4, 6.2, 41.5, 4.8, 8.8, 34.2, u);
+    setLerpVec(_look, 1.0, 5.4, 37.0, 0.0, 6.0, 32.3, u);
+    fov = lerp(42, 38, u);
   } else if (t < 29.2) {
     // S2c: Inside rampart view of Glasdale mocking beside the quivering ultimatum arrow (zero palisade occlusion)
     const u = easeInOut((t - 21.3) / 7.9);
@@ -96,11 +96,12 @@ export function updateCamera(camera, t) {
     setLerpVec(_look, -0.3, 4.2, 34.0, -0.3, 4.1, 34.2, u);
     fov = 38;
   } else if (t < 59.1) {
-    // S4b: Tight front-right hero shot on ladder framing upper torso, face & shoulder bolt impact
+    // S4b: Tight hero shot on ladder tracking Jeanne's climb & recoil when bolt hits at 55.6s
     const u = easeInOut((t - 52.5) / 6.6);
-    setLerpVec(_pos, -4.4, 5.0, 36.6, -3.6, 4.8, 36.0, u);
-    setLerpVec(_look, -0.3, 4.35, 34.4, -0.3, 4.15, 34.4, u);
-    fov = lerp(34, 32, u);
+    const slipCam = smoothstep(55.8, 59.0, t);
+    setLerpVec(_pos, -4.4, 5.0, 36.6, -3.6, lerp(4.8, 3.3, slipCam), 36.4, u);
+    setLerpVec(_look, -0.3, 4.35, 34.4, -0.3, lerp(4.15, 2.35, slipCam), 34.8, u);
+    fov = lerp(35, 34, u);
   } else if (t < 71.4) {
     // S5: Somber pull-back as Jeanne is helped back & French troops waver
     const u = easeInOut((t - 59.1) / 12.3);
@@ -108,20 +109,20 @@ export function updateCamera(camera, t) {
     setLerpVec(_look, 1.5, 3.0, 40.2, 1.2, 3.2, 39.0, u);
     fov = lerp(32, 37, u);
   } else if (t < 86.7) {
-    // S6: Hero low-angle push-in as white banner rises & troops crest the boulevard palisade
+    // S6: Hero low-angle push-in rising cleanly above palisade crest as troops storm boulevard
     const u = easeInOut((t - 71.4) / 15.3);
-    setLerpVec(_pos, -5.6, 3.5, 36.2, -5.0, 7.4, 33.4, u);
-    setLerpVec(_look, 0.8, 4.4, 39.2, -0.4, 5.4, 28.5, u);
-    fov = lerp(36, 40, u);
+    setLerpVec(_pos, -5.6, 3.5, 36.4, -7.2, 9.2, 35.8, u);
+    setLerpVec(_look, 0.8, 4.4, 39.2, 0.0, 5.4, 27.5, u);
+    fov = lerp(36, 42, u);
   } else if (t < 102.2) {
-    // S7 SIGNATURE SHOT: Continuous crane arc from river skim to collapsing drawbridge
+    // S7 SIGNATURE SHOT: Continuous crane arc strictly over open river channel (z <= 17.8, zero mound clip)
     const u = (t - 86.7) / 15.5;
     const crane = easeInOut(smoothstep(0.18, 0.68, u));
-    const x = lerp(-15.5, -11.4, easeInOut(u));
-    const y = lerp(4.2, 9.6, crane);
-    const z = lerp(21.6, 19.2, easeInOut(u));
+    const x = lerp(-19.5, -11.6, easeInOut(u));
+    const y = lerp(3.4, 9.6, crane);
+    const z = lerp(17.2, 17.6, easeInOut(u));
     _pos.set(x, y, z);
-    setLerpVec(_look, -4.5, 1.8, 15.5, 0.2, 3.8, 15.2, crane);
+    setLerpVec(_look, -6.5, 1.8, 15.5, 0.2, 3.8, 15.2, crane);
     fov = lerp(43, 39, crane);
   } else if (t < 105.5) {
     // S8a: Looking up at white French banner rising atop Les Tourelles in night embers

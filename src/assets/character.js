@@ -107,10 +107,10 @@ export function createJeanne(tex) {
   gorget.position.y = 0.02;
   neck.add(gorget);
 
-  // Pageboy dark bob hair cap
-  const hairCap = makeOutlinedMesh(new THREE.SphereGeometry(0.135, 14, 12, 0, Math.PI * 2, 0, Math.PI * 0.65), hairMat, { outline: 0.014 });
-  hairCap.position.set(0, 0.15, -0.01);
-  hairCap.rotation.x = -0.2;
+  // Pageboy dark bob hair cap (tilted back slightly so eyes & face stay clear)
+  const hairCap = makeOutlinedMesh(new THREE.SphereGeometry(0.136, 14, 12, 0, Math.PI * 2, 0, Math.PI * 0.60), hairMat, { outline: 0.014 });
+  hairCap.position.set(0, 0.168, -0.015);
+  hairCap.rotation.x = -0.34;
   neck.add(hairCap);
   const hairBack = makeOutlinedMesh(new THREE.CylinderGeometry(0.13, 0.145, 0.16, 12, 1, false, Math.PI * 0.25, Math.PI * 1.5), hairMat, { outline: 0.014 });
   hairBack.position.set(0, 0.07, -0.015);
