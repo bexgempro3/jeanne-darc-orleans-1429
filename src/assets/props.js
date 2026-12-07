@@ -1,6 +1,6 @@
 import * as THREE from "three";
 import { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.js";
-import { easeOut, lerp, mulberry32, PALETTE, smoothstep } from "../palette.js";
+import { clamp, easeOut, lerp, mulberry32, PALETTE, smoothstep } from "../palette.js";
 import { makeOutlinedMesh, makeToonMaterial } from "../toon.js";
 import { BRIDGE_Y, groundY } from "../env/loire.js";
 
