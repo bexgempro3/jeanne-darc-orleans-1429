@@ -15,7 +15,7 @@ export function parseVtt(raw) {
     if (ti === -1) continue;
     const [a, c] = lines[ti].split("-->");
     const start = parseVttTime(a);
-    const end = parseVttTime(c.split(/\s+/)[0]);
+    const end = parseVttTime(c.trim().split(/\s+/)[0]);
     const text = lines.slice(ti + 1).join("\n");
     if (text) cues.push({ start, end, text });
   }
@@ -47,17 +47,17 @@ export function createHud(canvas, vttCues) {
     { start: 105.5, end: 110.2, text: "8 MEI 1429 · ORLÉANS TERBEBAS" },
   ];
 
-  function drawTitleBanner(alpha, title, sub, yCenter) {
+  function drawTitleBanner(alpha, title, sub, xCenter, yCenter) {
     if (alpha <= 0.01) return;
     ctx.save();
     ctx.globalAlpha = alpha;
 
-    const boxW = 640;
-    const boxH = 112;
-    const x = (W - boxW) * 0.5;
+    const boxW = 540;
+    const boxH = 92;
+    const x = xCenter - boxW * 0.5;
     const y = yCenter - boxH * 0.5;
 
-    ctx.fillStyle = "rgba(18, 20, 26, 0.86)";
+    ctx.fillStyle = "rgba(18, 20, 26, 0.88)";
     drawRoundedRect(ctx, x, y, boxW, boxH, 10);
     ctx.fill();
 
@@ -67,14 +67,14 @@ export function createHud(canvas, vttCues) {
     ctx.stroke();
 
     ctx.fillStyle = PALETTE.captionBorder;
-    ctx.font = '700 32px "Cinzel", Georgia, serif';
+    ctx.font = '700 28px "Cinzel", Georgia, serif';
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
-    ctx.fillText(title, W * 0.5, yCenter - 17);
+    ctx.fillText(title, xCenter, yCenter - 14);
 
     ctx.fillStyle = PALETTE.captionText;
-    ctx.font = '600 18px "Plus Jakarta Sans", sans-serif';
-    ctx.fillText(sub, W * 0.5, yCenter + 22);
+    ctx.font = '600 17px "Plus Jakarta Sans", sans-serif';
+    ctx.fillText(sub, xCenter, yCenter + 19);
     ctx.restore();
   }
 
@@ -92,15 +92,15 @@ export function createHud(canvas, vttCues) {
       ctx.restore();
     }
 
-    // Opening historical title card (0.5s .. 4.9s, positioned cleanly in upper zone)
+    // Opening historical title card tucked cleanly in upper-left misty sky (0.5s .. 4.9s)
     const openIn = smoothstep(0.5, 1.15, t);
     const openOut = 1.0 - smoothstep(4.3, 5.0, t);
-    drawTitleBanner(openIn * openOut, "ORLÉANS · 7 MEI 1429", "Jatuhnya Benteng Les Tourelles", 118);
+    drawTitleBanner(openIn * openOut, "ORLÉANS · 7 MEI 1429", "Jatuhnya Benteng Les Tourelles", 316, 86);
 
     // Closing historical card (115.0s .. 119.2s)
     const closeIn = smoothstep(115.0, 115.7, t);
     const closeOut = 1.0 - smoothstep(118.6, 119.3, t);
-    drawTitleBanner(closeIn * closeOut, "7–8 MEI 1429 · ORLÉANS", "Titik Balik Perang Seratus Tahun", H * 0.44);
+    drawTitleBanner(closeIn * closeOut, "7–8 MEI 1429 · ORLÉANS", "Titik Balik Perang Seratus Tahun", W * 0.5, H * 0.44);
 
     // Subtle top-left date stamp
     for (const s of stamps) {

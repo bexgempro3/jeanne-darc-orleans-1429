@@ -35,13 +35,13 @@ export function createLesTourelles(tex) {
     map: tex.ashlarMap,
     bumpMap: tex.ashlarBump,
     bumpScale: 0.06,
-    color: PALETTE.limestone,
+    color: 0xb8ab93,
   });
   const darkStoneMat = makeToonMaterial(tex, {
     map: tex.ashlarMap,
     bumpMap: tex.ashlarBump,
     bumpScale: 0.05,
-    color: PALETTE.limestoneDark,
+    color: 0x8e8270,
   });
   const slateMat = makeToonMaterial(tex, {
     map: tex.slateMap,
@@ -351,10 +351,10 @@ export function createLesTourelles(tex) {
       fl.scale.set(1, f, 1);
     }
 
-    // Drawbridge charring & collapse in S7 (90..102s)
+    // Drawbridge charring & collapse in S7 (90..102s) — keep charred wood grain visible
     const charAmt = smoothstep(89.5, 96.0, t);
-    drawbridgeOakMat.color.setHex(0x9b7c5d).lerp(new THREE.Color(PALETTE.oakCharred), charAmt);
-    drawbridgeOakMat.emissiveIntensity = smoothstep(91.0, 96.2, t) * 1.15 * (1.0 - smoothstep(98.5, 102.0, t));
+    drawbridgeOakMat.color.setHex(0xa88665).lerp(new THREE.Color(0x3a281d), charAmt);
+    drawbridgeOakMat.emissiveIntensity = smoothstep(91.5, 96.2, t) * 0.22 * (1.0 - smoothstep(98.2, 101.5, t));
 
     const preCrack = smoothstep(96.0, 96.8, t);
     const collapse = easeIn(smoothstep(96.8, 98.7, t));

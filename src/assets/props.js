@@ -15,7 +15,7 @@ export function createSiegeProps(tex) {
   const redMat = makeToonMaterial(tex, { color: PALETTE.englishRed });
   const flameOuterMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(1.85, 0.62, 0.12) });
   const flameCoreMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(2.4, 1.6, 0.45) });
-  const smokeMat = makeToonMaterial(tex, { color: 0x6a6159, transparent: true, opacity: 0.72 });
+  const smokeMat = makeToonMaterial(tex, { color: 0x7b7168, transparent: true, opacity: 0.42 });
 
   // 1. S2 Ultimatum Arrow with Rolled Parchment Letter
   const letterArrow = new THREE.Group();
@@ -143,11 +143,11 @@ export function createSiegeProps(tex) {
 
   const rngFx = mulberry32(9988);
   const smokeSeeds = Array.from({ length: smokeCount }, () => ({
-    bx: -14 + rngFx() * 28,
-    bz: 6 + rngFx() * 30,
-    speed: 0.6 + rngFx() * 0.8,
+    bx: 2.0 + rngFx() * 20.0,
+    bz: 8 + rngFx() * 24,
+    speed: 0.55 + rngFx() * 0.7,
     phase: rngFx() * 10,
-    sc: 0.7 + rngFx() * 1.2,
+    sc: 0.5 + rngFx() * 0.65,
   }));
   const emberSeeds = Array.from({ length: emberCount }, () => ({
     bx: -8 + rngFx() * 16,
@@ -245,10 +245,10 @@ export function createSiegeProps(tex) {
       for (let i = 0; i < smokeCount; i++) {
         const s = smokeSeeds[i];
         const age = ((t * s.speed * 0.25 + s.phase) % 1.0);
-        const sx = s.bx + age * 8.5;
-        const sy = 2.0 + age * 11.5;
-        const sz = s.bz + Math.sin(t * 0.6 + s.phase) * 1.2;
-        const size = s.sc * Math.sin(age * Math.PI) * battleSmoke * 1.45;
+        const sx = s.bx + age * 10.5;
+        const sy = 5.6 + age * 12.0;
+        const sz = s.bz + Math.sin(t * 0.6 + s.phase) * 1.1;
+        const size = s.sc * Math.sin(age * Math.PI) * battleSmoke * 1.05;
         dummy.position.set(sx, sy, sz);
         dummy.rotation.set(t * 0.3 + s.phase, t * 0.4, 0);
         dummy.scale.setScalar(Math.max(0.001, size));

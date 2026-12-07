@@ -148,11 +148,12 @@ export function createLoireEnvironment(tex) {
 
         vec3 col = mix(uWaterDeep, uWaterHi, clamp(band * 0.42 + shoreWake, 0.0, 1.0));
 
-        // Dynamic fire reflection pool on river surface
+        // Dynamic cel-banded fire reflection waves on river surface
         float dFire = length(vWorldPos.xz - uFirePos.xz);
-        float refWave = 0.7 + 0.3 * sin(uv.x * 1.5 - uTime * 5.0 + uv.y * 2.4);
-        float glow = exp(-dFire * 0.14) * uFireIntensity * refWave;
-        col += vec3(1.15, 0.52, 0.14) * step(0.16, glow) * clamp(glow * 1.4, 0.0, 1.35);
+        float refWave = step(0.15, sin(uv.x * 1.8 - uTime * 5.2 + sin(uv.y * 2.1) * 1.5));
+        float glow = exp(-dFire * 0.15) * uFireIntensity;
+        vec3 fireCol = mix(vec3(0.92, 0.36, 0.08), vec3(1.15, 0.72, 0.18), step(0.45, glow));
+        col = mix(col, fireCol, clamp(glow * (0.45 + 0.55 * refWave), 0.0, 0.85));
 
         // Exponential squared fog matching scene.fog
         float dist = length(cameraPosition - vWorldPos);
@@ -173,9 +174,9 @@ export function createLoireEnvironment(tex) {
   const earthTex = tex.earthMap.clone();
   earthTex.repeat.set(16, 10);
   earthTex.needsUpdate = true;
-  const earthMat = makeToonMaterial(tex, { map: earthTex, color: 0x8b7e65 });
-  const grassMat = makeToonMaterial(tex, { map: earthTex, color: PALETTE.grass });
-  const stoneQuayMat = makeToonMaterial(tex, { map: tex.ashlarMap, bumpMap: tex.ashlarBump, color: PALETTE.limestoneDark });
+  const earthMat = makeToonMaterial(tex, { map: earthTex, color: 0xa69b7b });
+  const grassMat = makeToonMaterial(tex, { map: earthTex, color: 0x717d52 });
+  const stoneQuayMat = makeToonMaterial(tex, { map: tex.ashlarMap, bumpMap: tex.ashlarBump, color: 0x8e8372 });
 
   // Southern staging terrain mesh sculpted directly from groundY
   const southGeo = new THREE.PlaneGeometry(240, 82, 80, 32);
@@ -198,11 +199,23 @@ export function createLoireEnvironment(tex) {
   ditchWater.position.set(0, 0.48, 36.6);
   group.add(ditchWater);
 
-  // Artillery Island (Ile aux Toiles) at (-26, -11)
-  const islandGeo = new THREE.CylinderGeometry(7.2, 11.5, 3.4, 24);
+  // Artillery Island (Ile aux Toiles) at (-26, -11) with timber gabions & powder barrels
+  const islandGeo = new THREE.CylinderGeometry(7.6, 11.8, 3.4, 24);
   const island = makeOutlinedMesh(islandGeo, grassMat, { outline: 0.02, castShadow: false, receiveShadow: true });
   island.position.set(-26, -0.25, -11);
   group.add(island);
+
+  const gabionMat = makeToonMaterial(tex, { map: tex.oakMap, color: 0xb6956c });
+  for (const [gx, gz] of [[-23.5, -9.2], [-24.8, -8.3], [-22.6, -10.5], [-27.8, -12.8]]) {
+    const g = makeOutlinedMesh(new THREE.CylinderGeometry(0.55, 0.58, 1.15, 10), gabionMat, { outline: 0.014 });
+    g.position.set(gx, groundY(gx, gz, 1) + 0.55, gz);
+    group.add(g);
+  }
+  // Low defensive timber parapet on island facing Les Tourelles
+  const islandWall = makeOutlinedMesh(new THREE.BoxGeometry(5.8, 1.0, 0.45), gabionMat, { outline: 0.016 });
+  islandWall.position.set(-23.8, 1.85, -9.0);
+  islandWall.rotation.y = Math.atan2(26, 14);
+  group.add(islandWall);
 
   // 4. North Bank (Orleans Quay & Medieval Skyline Silhouette)
   const northBank = new THREE.Mesh(new THREE.BoxGeometry(260, 5.2, 80), earthMat);
@@ -278,36 +291,64 @@ export function createLoireEnvironment(tex) {
   }
   group.add(campTents);
 
-  // 6. Riverside Trees & Bushes along far banks (InstancedMesh)
+  // 6. Multi-tiered Medieval Woodcut Trees & Southern Staging Props (InstancedMesh)
   const treeCount = 34;
-  const trunkGeo = new THREE.CylinderGeometry(0.22, 0.35, 3.2, 6);
-  trunkGeo.translate(0, 1.6, 0);
-  const crownGeo = new THREE.DodecahedronGeometry(1.9, 1);
-  crownGeo.translate(0, 4.1, 0);
+  const trunkGeo = new THREE.CylinderGeometry(0.22, 0.38, 3.4, 7);
+  trunkGeo.translate(0, 1.7, 0);
+  const crownLowGeo = new THREE.ConeGeometry(2.1, 3.2, 7);
+  crownLowGeo.translate(0, 4.0, 0);
+  const crownMidGeo = new THREE.ConeGeometry(1.65, 2.8, 7);
+  crownMidGeo.translate(0, 5.5, 0);
+  const crownTopGeo = new THREE.ConeGeometry(1.05, 2.2, 7);
+  crownTopGeo.translate(0, 6.8, 0);
   const trunkMat = makeToonMaterial(tex, { color: PALETTE.oak });
-  const crownMat = makeToonMaterial(tex, { color: 0x3f4e31 });
+  const crownMat = makeToonMaterial(tex, { color: 0x4b5c39 });
+  const crownTopMat = makeToonMaterial(tex, { color: 0x5c7046 });
   const trunks = new THREE.InstancedMesh(trunkGeo, trunkMat, treeCount);
-  const crowns = new THREE.InstancedMesh(crownGeo, crownMat, treeCount);
-  trunks.castShadow = true;
-  crowns.castShadow = true;
+  const crownsL = new THREE.InstancedMesh(crownLowGeo, crownMat, treeCount);
+  const crownsM = new THREE.InstancedMesh(crownMidGeo, crownMat, treeCount);
+  const crownsT = new THREE.InstancedMesh(crownTopGeo, crownTopMat, treeCount);
+  trunks.castShadow = crownsL.castShadow = crownsM.castShadow = true;
 
   const rngTree = mulberry32(705);
   const dummy = new THREE.Object3D();
   for (let i = 0; i < treeCount; i++) {
-    const tx = (i % 2 === 0 ? -1 : 1) * (25 + rngTree() * 58);
-    const tz = 44 + rngTree() * 34;
+    const tx = (i % 2 === 0 ? -1 : 1) * (16 + rngTree() * 60);
+    const tz = 46 + rngTree() * 34;
     const ty = groundY(tx, tz, 1);
-    const s = 0.8 + rngTree() * 0.7;
+    const s = 0.85 + rngTree() * 0.75;
     dummy.position.set(tx, ty - 0.1, tz);
     dummy.rotation.set(0, rngTree() * Math.PI * 2, 0);
     dummy.scale.set(s, s, s);
     dummy.updateMatrix();
     trunks.setMatrixAt(i, dummy.matrix);
-    crowns.setMatrixAt(i, dummy.matrix);
+    crownsL.setMatrixAt(i, dummy.matrix);
+    crownsM.setMatrixAt(i, dummy.matrix);
+    crownsT.setMatrixAt(i, dummy.matrix);
   }
   trunks.instanceMatrix.needsUpdate = true;
-  crowns.instanceMatrix.needsUpdate = true;
-  group.add(trunks, crowns);
+  crownsL.instanceMatrix.needsUpdate = true;
+  crownsM.instanceMatrix.needsUpdate = true;
+  crownsT.instanceMatrix.needsUpdate = true;
+  group.add(trunks, crownsL, crownsM, crownsT);
+
+  // Supply barrels & wooden palisade markers on southern staging field
+  const propCount = 16;
+  const barrelGeo = new THREE.CylinderGeometry(0.36, 0.34, 0.92, 10);
+  barrelGeo.translate(0, 0.46, 0);
+  const barrels = new THREE.InstancedMesh(barrelGeo, gabionMat, propCount);
+  const rngProp = mulberry32(2029);
+  for (let i = 0; i < propCount; i++) {
+    const px = -14 + rngProp() * 28;
+    const pz = 42.5 + rngProp() * 14;
+    dummy.position.set(px, groundY(px, pz, 1) - 0.03, pz);
+    dummy.rotation.set(0, rngProp() * Math.PI, 0);
+    dummy.scale.setScalar(0.9 + rngProp() * 0.25);
+    dummy.updateMatrix();
+    barrels.setMatrixAt(i, dummy.matrix);
+  }
+  barrels.instanceMatrix.needsUpdate = true;
+  group.add(barrels);
 
   function update(t, firePos, fireIntensity) {
     waterUniforms.uTime.value = t;

@@ -60,29 +60,29 @@ export function updateCamera(camera, t) {
   let fov = 40;
 
   if (t < 13.45) {
-    // S1: Sweeping crane over foggy Loire river toward twin towers of Les Tourelles
+    // S1: Sweeping crane over foggy Loire river framing Les Tourelles in lower-right for title card clearance
     const u = easeInOut(t / 13.45);
-    setLerpVec(_pos, -23.0, 17.5, -28.0, -11.5, 8.0, -14.5, u);
-    setLerpVec(_look, 0.0, 10.5, 3.5, 0.5, 8.2, 3.0, u);
+    setLerpVec(_pos, -23.0, 17.5, -28.0, -11.5, 8.2, -14.5, u);
+    setLerpVec(_look, -3.5, 11.5, 3.5, 0.2, 8.6, 3.0, u);
     fov = lerp(46, 42, u);
   } else if (t < 17.9) {
-    // S2a: Hero 3/4 portrait of Jeanne holding her white-gold banner
+    // S2a: Hero 3/4 portrait of Jeanne holding her banner with Les Tourelles looming behind
     const u = easeInOut((t - 13.45) / 4.45);
-    setLerpVec(_pos, -1.6, 3.6, 39.4, -0.5, 3.7, 39.2, u);
-    setLerpVec(_look, 2.0, 3.5, 43.2, 2.0, 3.7, 43.2, u);
-    fov = 33;
+    setLerpVec(_pos, 5.5, 3.5, 47.2, 4.8, 3.5, 46.6, u);
+    setLerpVec(_look, 1.0, 3.7, 36.0, 1.2, 3.8, 38.0, u);
+    fov = 36;
   } else if (t < 21.3) {
-    // S2b: Follow ultimatum arrow soaring across moat into English palisade
+    // S2b: Follow ultimatum arrow soaring across moat toward English palisade crest
     const u = easeOut((t - 17.9) / 3.4);
-    setLerpVec(_pos, 3.6, 4.4, 41.2, -3.0, 6.2, 36.2, u);
-    setLerpVec(_look, 1.0, 4.8, 38.0, 0.0, 5.8, 32.5, u);
-    fov = lerp(35, 30, u);
+    setLerpVec(_pos, 3.8, 4.6, 41.2, -2.4, 7.2, 35.8, u);
+    setLerpVec(_look, 1.0, 4.9, 38.0, 0.0, 6.0, 32.3, u);
+    fov = lerp(36, 32, u);
   } else if (t < 29.2) {
-    // S2c: Over-shoulder view of quivering letter arrow & mocking English commander
+    // S2c: Inside rampart view of Glasdale mocking beside the quivering ultimatum arrow (zero palisade occlusion)
     const u = easeInOut((t - 21.3) / 7.9);
-    setLerpVec(_pos, -3.0, 6.2, 36.2, -1.8, 6.3, 35.0, u);
-    setLerpVec(_look, 0.0, 5.9, 32.2, 0.2, 6.0, 31.8, u);
-    fov = 28;
+    setLerpVec(_pos, -3.4, 6.6, 29.5, -2.4, 6.5, 29.9, u);
+    setLerpVec(_look, 0.2, 6.0, 32.0, 0.1, 6.0, 32.2, u);
+    fov = 32;
   } else if (t < 44.5) {
     // S3: Low-angle lateral track along stone bridge as citizen planks slam down
     const u = easeInOut((t - 29.2) / 15.3);
@@ -92,21 +92,21 @@ export function updateCamera(camera, t) {
   } else if (t < 52.5) {
     // S4a: Diagonal ditch assault under crossbow volleys & rising ladders
     const u = easeInOut((t - 44.5) / 8.0);
-    setLerpVec(_pos, -11.5, 3.8, 39.2, -5.6, 3.3, 36.8, u);
-    setLerpVec(_look, -0.3, 4.2, 33.4, -0.3, 3.9, 33.6, u);
-    fov = 36;
+    setLerpVec(_pos, -10.5, 4.4, 40.5, -5.6, 4.2, 37.5, u);
+    setLerpVec(_look, -0.3, 4.2, 34.0, -0.3, 4.1, 34.2, u);
+    fov = 38;
   } else if (t < 59.1) {
-    // S4b: Tight front-right hero shot on ladder when bolt hits shoulder at 55.6s
+    // S4b: Tight front-right hero shot on ladder framing upper torso, face & shoulder bolt impact
     const u = easeInOut((t - 52.5) / 6.6);
-    setLerpVec(_pos, -3.5, 4.1, 35.0, -2.7, 3.8, 34.6, u);
-    setLerpVec(_look, -0.3, 3.6, 34.2, -0.3, 3.4, 34.4, u);
-    fov = lerp(28, 25, u);
+    setLerpVec(_pos, -4.4, 5.0, 36.6, -3.6, 4.8, 36.0, u);
+    setLerpVec(_look, -0.3, 4.35, 34.4, -0.3, 4.15, 34.4, u);
+    fov = lerp(34, 32, u);
   } else if (t < 71.4) {
     // S5: Somber pull-back as Jeanne is helped back & French troops waver
     const u = easeInOut((t - 59.1) / 12.3);
     setLerpVec(_pos, 4.8, 3.6, 39.5, 10.5, 5.6, 46.8, u);
     setLerpVec(_look, 1.5, 3.0, 40.2, 1.2, 3.2, 39.0, u);
-    fov = lerp(30, 36, u);
+    fov = lerp(32, 37, u);
   } else if (t < 86.7) {
     // S6: Hero low-angle push-in through dusk smoke as white banner rises & troops charge
     const u = easeInOut((t - 71.4) / 15.3);
@@ -117,12 +117,12 @@ export function updateCamera(camera, t) {
     // S7 SIGNATURE SHOT: Continuous crane arc from river skim to collapsing drawbridge
     const u = (t - 86.7) / 15.5;
     const crane = easeInOut(smoothstep(0.22, 0.72, u));
-    const x = lerp(-15.5, -10.8, easeInOut(u));
-    const y = lerp(2.1, 8.8, crane);
-    const z = lerp(19.5, 18.2, easeInOut(u));
+    const x = lerp(-14.5, -11.2, easeInOut(u));
+    const y = lerp(2.8, 9.5, crane);
+    const z = lerp(20.6, 19.2, easeInOut(u));
     _pos.set(x, y, z);
-    setLerpVec(_look, -5.5, 1.4, 15.5, 0.2, 3.4, 15.2, crane);
-    fov = lerp(42, 38, crane);
+    setLerpVec(_look, -5.5, 1.6, 15.5, 0.2, 3.8, 15.2, crane);
+    fov = lerp(43, 39, crane);
   } else if (t < 105.5) {
     // S8a: Looking up at white French banner rising atop Les Tourelles in night embers
     const u = easeOut((t - 102.2) / 3.3);

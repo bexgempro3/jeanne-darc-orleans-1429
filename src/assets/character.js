@@ -1,5 +1,6 @@
 import * as THREE from "three";
 import { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.js";
+import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
 import { clamp, easeIn, easeInOut, easeOut, lerp, mulberry32, PALETTE, smoothstep } from "../palette.js";
 import { makeOutlinedMesh, makeToonMaterial } from "../toon.js";
 import { BRIDGE_Y, groundY } from "../env/loire.js";
@@ -88,6 +89,23 @@ export function createJeanne(tex) {
   const head = makeOutlinedMesh(new THREE.SphereGeometry(0.125, 16, 14), skinMat, { outline: 0.015 });
   head.position.y = 0.14;
   neck.add(head);
+
+  // Subtle ink eyes & brows on front face (+Z)
+  const inkMat = new THREE.MeshBasicMaterial({ color: PALETTE.ink });
+  for (const ex of [-0.042, 0.042]) {
+    const eye = new THREE.Mesh(new THREE.SphereGeometry(0.014, 6, 6), inkMat);
+    eye.position.set(ex, 0.145, 0.118);
+    neck.add(eye);
+    const brow = new THREE.Mesh(new THREE.BoxGeometry(0.036, 0.008, 0.01), inkMat);
+    brow.position.set(ex, 0.172, 0.118);
+    brow.rotation.z = ex < 0 ? 0.12 : -0.12;
+    neck.add(brow);
+  }
+
+  // Steel gorget collar around base of neck
+  const gorget = makeOutlinedMesh(new THREE.CylinderGeometry(0.09, 0.14, 0.08, 12), steelMat, { outline: 0.012 });
+  gorget.position.y = 0.02;
+  neck.add(gorget);
 
   // Pageboy dark bob hair cap
   const hairCap = makeOutlinedMesh(new THREE.SphereGeometry(0.135, 14, 12, 0, Math.PI * 2, 0, Math.PI * 0.65), hairMat, { outline: 0.014 });
@@ -193,13 +211,15 @@ export function createJeanne(tex) {
       x = -4.2; z = 46.5; yaw = Math.PI;
       armRFlex = -0.85; elbowR = -0.35;
     } else if (t < 29.20) {
-      // S2: Hero reveal facing Les Tourelles, raises banner slightly as ultimatum arrow flies
-      x = 2.0; z = 43.2; yaw = Math.PI - 0.22;
-      const raise = smoothstep(14.0, 17.5, t);
-      armRFlex = lerp(-0.65, -1.28, raise);
-      elbowR = lerp(-0.55, -0.18, raise);
-      armLFlex = lerp(-0.25, -0.8, smoothstep(17.4, 18.2, t));
-      bannerTilt = lerp(0.15, 0.35, raise);
+      // S2: Hero 3/4 portrait facing camera then turns toward Les Tourelles for ultimatum shot
+      x = 2.5; z = 43.4;
+      const turn = smoothstep(16.6, 17.85, t);
+      yaw = lerp(0.55, Math.PI - 0.12, turn);
+      const raise = smoothstep(13.8, 16.5, t);
+      armRFlex = lerp(-0.85, -1.42, raise);
+      elbowR = lerp(-0.55, -0.22, raise);
+      armLFlex = lerp(-0.25, -0.78, smoothstep(17.4, 18.2, t));
+      bannerTilt = lerp(0.10, 0.06, raise);
     } else if (t < 44.50) {
       // S3: Advancing onto bridge / south bank
       const u = smoothstep(30.0, 44.0, t);
@@ -382,7 +402,8 @@ export function createGlasdale(tex) {
 }
 
 /**
- * Instanced battalions of French & English soldiers grounded cleanly to terrain/bridge.
+ * Instanced battalions of French & English soldiers with kettle-hat helmets,
+ * armored limbs, split booted legs, shields, and spears grounded to terrain/bridge.
  */
 export function createBattalions(tex) {
   const group = new THREE.Group();
@@ -391,32 +412,52 @@ export function createBattalions(tex) {
   const frCount = 34;
   const enCount = 22;
 
-  const torsoGeo = new RoundedBoxGeometry(0.38, 0.72, 0.24, 2, 0.05);
-  torsoGeo.translate(0, 1.05, 0);
-  const headGeo = new THREE.SphereGeometry(0.14, 10, 8);
-  headGeo.translate(0, 1.58, 0);
-  const legsGeo = new THREE.CylinderGeometry(0.14, 0.12, 0.72, 8);
-  legsGeo.translate(0, 0.36, 0);
-  const shieldGeo = new RoundedBoxGeometry(0.46, 0.68, 0.06, 2, 0.02);
-  shieldGeo.translate(-0.24, 1.08, 0.16);
+  const prep = (g) => g.toNonIndexed();
+  const bodyCore = prep(new THREE.CylinderGeometry(0.18, 0.23, 0.74, 10)).translate(0, 1.06, 0);
+  const pauldronL = prep(new THREE.SphereGeometry(0.09, 8, 6)).translate(-0.22, 1.35, 0);
+  const pauldronR = prep(new THREE.SphereGeometry(0.09, 8, 6)).translate(0.22, 1.35, 0);
+  const armL = prep(new THREE.CylinderGeometry(0.055, 0.045, 0.48, 7)).translate(-0.24, 1.10, 0.06);
+  const armR = prep(new THREE.CylinderGeometry(0.055, 0.045, 0.48, 7)).translate(0.24, 1.10, 0.06);
+  const torsoGeo = mergeGeometries([bodyCore, pauldronL, pauldronR, armL, armR]);
+
+  const dome = prep(new THREE.SphereGeometry(0.145, 10, 8)).translate(0, 1.58, 0);
+  const brim = prep(new THREE.CylinderGeometry(0.16, 0.25, 0.06, 12)).translate(0, 1.63, 0);
+  const crest = prep(new THREE.ConeGeometry(0.135, 0.14, 10)).translate(0, 1.72, 0);
+  const headGeo = mergeGeometries([dome, brim, crest]);
+
+  const legL = prep(new THREE.CylinderGeometry(0.065, 0.05, 0.68, 7)).translate(-0.10, 0.36, 0);
+  const legR = prep(new THREE.CylinderGeometry(0.065, 0.05, 0.68, 7)).translate(0.10, 0.36, 0);
+  const bootL = prep(new THREE.BoxGeometry(0.10, 0.08, 0.19)).translate(-0.10, 0.04, 0.04);
+  const bootR = prep(new THREE.BoxGeometry(0.10, 0.08, 0.19)).translate(0.10, 0.04, 0.04);
+  const legsGeo = mergeGeometries([legL, legR, bootL, bootR]);
+
+  const shieldGeo = new RoundedBoxGeometry(0.44, 0.66, 0.06, 2, 0.02);
+  shieldGeo.translate(-0.27, 1.06, 0.18);
+
+  const spearShaft = prep(new THREE.CylinderGeometry(0.02, 0.024, 2.35, 6)).translate(0.27, 1.45, 0.14);
+  const spearTip = prep(new THREE.ConeGeometry(0.045, 0.22, 5)).translate(0.27, 2.72, 0.14);
+  const spearGeo = mergeGeometries([spearShaft, spearTip]);
 
   const frBodyMat = makeToonMaterial(tex, { color: PALETTE.frenchBlue });
   const enBodyMat = makeToonMaterial(tex, { color: PALETTE.englishRed });
   const steelMat = makeToonMaterial(tex, { map: tex.steelMap, color: PALETTE.steel });
   const shieldMat = makeToonMaterial(tex, { map: tex.oakMap, color: 0xffffff });
+  const spearMat = makeToonMaterial(tex, { map: tex.oakMap, color: 0x9b8468 });
 
   const frBody = new THREE.InstancedMesh(torsoGeo, frBodyMat, frCount);
   const frHead = new THREE.InstancedMesh(headGeo, steelMat, frCount);
   const frLegs = new THREE.InstancedMesh(legsGeo, steelMat, frCount);
   const frShield = new THREE.InstancedMesh(shieldGeo, shieldMat, frCount);
+  const frSpear = new THREE.InstancedMesh(spearGeo, spearMat, frCount);
   frBody.castShadow = frHead.castShadow = frLegs.castShadow = true;
 
   const enBody = new THREE.InstancedMesh(torsoGeo, enBodyMat, enCount);
   const enHead = new THREE.InstancedMesh(headGeo, steelMat, enCount);
   const enLegs = new THREE.InstancedMesh(legsGeo, steelMat, enCount);
+  const enSpear = new THREE.InstancedMesh(spearGeo, spearMat, enCount);
   enBody.castShadow = enHead.castShadow = enLegs.castShadow = true;
 
-  group.add(frBody, frHead, frLegs, frShield, enBody, enHead, enLegs);
+  group.add(frBody, frHead, frLegs, frShield, frSpear, enBody, enHead, enLegs, enSpear);
 
   const rng = mulberry32(7755);
   const frSeeds = Array.from({ length: frCount }, (_, i) => ({
@@ -496,11 +537,13 @@ export function createBattalions(tex) {
       frHead.setMatrixAt(i, dummy.matrix);
       frLegs.setMatrixAt(i, dummy.matrix);
       frShield.setMatrixAt(i, dummy.matrix);
+      frSpear.setMatrixAt(i, dummy.matrix);
     }
     frBody.instanceMatrix.needsUpdate = true;
     frHead.instanceMatrix.needsUpdate = true;
     frLegs.instanceMatrix.needsUpdate = true;
     frShield.instanceMatrix.needsUpdate = true;
+    frSpear.instanceMatrix.needsUpdate = true;
 
     // Update English defenders
     for (let i = 0; i < enCount; i++) {
@@ -547,10 +590,12 @@ export function createBattalions(tex) {
       enBody.setMatrixAt(i, dummy.matrix);
       enHead.setMatrixAt(i, dummy.matrix);
       enLegs.setMatrixAt(i, dummy.matrix);
+      enSpear.setMatrixAt(i, dummy.matrix);
     }
     enBody.instanceMatrix.needsUpdate = true;
     enHead.instanceMatrix.needsUpdate = true;
     enLegs.instanceMatrix.needsUpdate = true;
+    enSpear.instanceMatrix.needsUpdate = true;
   }
 
   return { group, update };

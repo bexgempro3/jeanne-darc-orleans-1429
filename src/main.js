@@ -56,11 +56,33 @@ sunLight.shadow.camera.bottom = -45;
 sunLight.target.position.set(0, 4, 14);
 scene.add(sunLight, sunLight.target);
 
-const hemiLight = new THREE.HemisphereLight(0x9eb8d6, 0x3b352d, 1.05);
+const hemiLight = new THREE.HemisphereLight(0x9eb8d6, 0x3b352d, 1.25);
 scene.add(hemiLight);
+
+const fillLight = new THREE.DirectionalLight(0xaac4e8, 0.72);
+fillLight.position.set(-40, 28, -36);
+scene.add(fillLight);
 
 const fireLight = new THREE.PointLight(0xff7d22, 0.0, 28, 1.6);
 scene.add(fireLight);
+
+// Atomic WebGL HUD overlay scene (avoids dual-canvas compositor stale-buffer artifacts)
+const hudTexture = new THREE.CanvasTexture(hudCanvas);
+hudTexture.colorSpace = THREE.SRGBColorSpace;
+hudTexture.minFilter = THREE.LinearFilter;
+hudTexture.magFilter = THREE.LinearFilter;
+const hudScene = new THREE.Scene();
+const hudCamera = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
+const hudQuad = new THREE.Mesh(
+  new THREE.PlaneGeometry(2, 2),
+  new THREE.MeshBasicMaterial({
+    map: hudTexture,
+    transparent: true,
+    depthTest: false,
+    depthWrite: false,
+  })
+);
+hudScene.add(hudQuad);
 
 // Build procedural textures & scene modules
 const textures = createTextures();
@@ -137,8 +159,8 @@ window.render = function render(t) {
 
   sunLight.color.copy(skyState.sunColor);
   sunLight.intensity = skyState.sunIntensity;
-  const sunAng = 0.65 + (sec / DUR) * 1.1;
-  sunLight.position.set(Math.cos(sunAng) * 46, 32 + Math.sin(sunAng) * 20, 28);
+  const sunAng = -2.2 + (sec / DUR) * 1.9;
+  sunLight.position.set(Math.cos(sunAng) * 48, 34 + Math.sin(sec * 0.03) * 12, Math.sin(sunAng) * 44);
   loire.skyUniforms.uSunDir.value.copy(sunLight.position).normalize();
 
   hemiLight.color.copy(skyState.hemiSky);
@@ -156,10 +178,17 @@ window.render = function render(t) {
   fireLight.position.set(firePos.x, firePos.y + 1.4, firePos.z);
   fireLight.intensity = fireIntensity * 18.0 * (0.9 + 0.1 * Math.sin(sec * 17.0));
 
-  // 3. Camera & render
+  // 3. Camera & render (with atomic HUD overlay composite)
   updateCamera(camera, sec);
   composer.render();
-  if (hud) hud.render(sec);
+  if (hud) {
+    hud.render(sec);
+    hudTexture.needsUpdate = true;
+    renderer.autoClear = false;
+    renderer.clearDepth();
+    renderer.render(hudScene, hudCamera);
+    renderer.autoClear = true;
+  }
 };
 
 async function init() {
