@@ -106,9 +106,9 @@ jobs:
       - name: Ensure Playwright Headless Shell & deps
         run: |
           if [ "${{ steps.pw-cache.outputs.cache-hit }}" != "true" ]; then
-            npx playwright-core install chromium-headless-shell
+            node node_modules/playwright-core/cli.js install chromium-headless-shell
           fi
-          npx playwright-core install-deps chromium-headless-shell
+          node node_modules/playwright-core/cli.js install-deps chromium-headless-shell
 
       - name: Render chunk ${{ matrix.chunk.idx }}
         run: |
