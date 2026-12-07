@@ -349,9 +349,9 @@ export function createLesTourelles(tex) {
       fl.scale.set(1, f, 1);
     }
 
-    // Drawbridge charring & collapse in S7 (90..102s) — keep charred wood grain visible
+    // Drawbridge charring & collapse in S7 (90..102s) — keep plank texture & ink edges legible
     const charAmt = smoothstep(89.5, 96.0, t);
-    drawbridgeOakMat.color.setHex(0x8e6e52).lerp(new THREE.Color(0x36281e), charAmt);
+    drawbridgeOakMat.color.setHex(0x9a7859).lerp(new THREE.Color(0x5c4130), charAmt);
 
     const preCrack = smoothstep(96.0, 96.8, t);
     const collapse = easeIn(smoothstep(96.8, 98.7, t));

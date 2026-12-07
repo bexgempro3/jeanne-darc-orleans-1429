@@ -567,8 +567,12 @@ export function createBattalions(tex) {
           rz = fall * ((i % 2 === 0 ? 1 : -1) * 0.9);
           ry = Math.PI;
         } else {
-          x = lerp(e.x, (i % 5 - 2) * 1.1, panic * 0.7);
-          z = lerp(e.z, 7.0 + (i % 4), panic);
+          // Funnel retreating defenders onto drawbridge corridor (|x| <= 2.2) before spreading on Les Tourelles pier
+          const midZ = lerp(e.z, 6.5 + (i % 4), panic);
+          const onBridge = midZ > 10.5 && midZ < 20.5;
+          const targetX = onBridge ? clamp(e.x * 0.16, -2.1, 2.1) : (i % 5 - 2) * 1.1;
+          x = lerp(e.x, targetX, onBridge ? Math.min(1.0, panic * 1.6) : panic * 0.7);
+          z = midZ;
           ry = Math.PI;
           y = groundY(x, z, 1);
         }

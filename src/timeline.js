@@ -74,9 +74,9 @@ export function updateCamera(camera, t) {
   } else if (t < 21.3) {
     // S2b: Wide elevated arc over the ditch showing ultimatum arrow flying to top of palisade
     const u = easeOut((t - 17.9) / 3.4);
-    setLerpVec(_pos, 5.4, 6.2, 41.5, 4.8, 8.8, 34.2, u);
-    setLerpVec(_look, 1.0, 5.4, 37.0, 0.0, 6.0, 32.3, u);
-    fov = lerp(42, 38, u);
+    setLerpVec(_pos, 6.4, 7.2, 42.0, 6.8, 9.6, 35.8, u);
+    setLerpVec(_look, 1.0, 5.4, 37.0, 0.0, 6.1, 32.3, u);
+    fov = lerp(42, 39, u);
   } else if (t < 29.2) {
     // S2c: Inside rampart view of Glasdale mocking beside the quivering ultimatum arrow (zero palisade occlusion)
     const u = easeInOut((t - 21.3) / 7.9);
@@ -99,8 +99,8 @@ export function updateCamera(camera, t) {
     // S4b: Tight hero shot on ladder tracking Jeanne's climb & recoil when bolt hits at 55.6s
     const u = easeInOut((t - 52.5) / 6.6);
     const slipCam = smoothstep(55.8, 59.0, t);
-    setLerpVec(_pos, -4.4, 5.0, 36.6, -3.6, lerp(4.8, 3.3, slipCam), 36.4, u);
-    setLerpVec(_look, -0.3, 4.35, 34.4, -0.3, lerp(4.15, 2.35, slipCam), 34.8, u);
+    setLerpVec(_pos, -4.4, 5.0, 36.6, -3.6, lerp(4.8, 3.6, slipCam), 36.6, u);
+    setLerpVec(_look, -0.3, 4.35, 34.4, -0.3, lerp(4.15, 2.85, slipCam), 34.8, u);
     fov = lerp(35, 34, u);
   } else if (t < 71.4) {
     // S5: Somber pull-back as Jeanne is helped back & French troops waver
