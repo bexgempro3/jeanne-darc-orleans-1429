@@ -1,0 +1,47 @@
+{
+  "voice": "Charon",
+  "defaultStyle": "engaging, grounded documentary storyteller",
+  "lang": "id",
+  "scenes": [
+    {
+      "id": "S1",
+      "style": "tense, steady documentary opening",
+      "text": "Tujuh bulan dikepung pasukan Inggris, kota Orléans hampir kehabisan napas. <short pause> Di ujung selatan jembatan Sungai Loire, berdiri benteng kembar Les Tourelles—satu-satunya pintu keluar yang terkunci rapat."
+    },
+    {
+      "id": "S2",
+      "style": "calm, sharp storytelling",
+      "text": "Dua hari sebelum serangan, seorang gadis tujuh belas tahun bernama Jeanne d'Arc mengirim surat lewat anak panah yang ditembakkan ke pagar kayu benteng. <short pause> Isinya sederhana: tinggalkan pengepungan, atau dipaksa mundur. Komandan Inggris di dalamnya cuma tertawa."
+    },
+    {
+      "id": "S3",
+      "style": "rising pace, focused",
+      "text": "Subuh tujuh Mei seribu empat ratus dua puluh sembilan, pasukan Prancis menyeberang ke sisi selatan sungai. <short pause> Warga kota buru-buru menambal lengkung jembatan yang terputus memakai balok kayu seadanya—membuka jalur serbu langsung ke kaki benteng."
+    },
+    {
+      "id": "S4",
+      "style": "urgent, breathless action",
+      "text": "Dari atas menara, anak panah busur silang jatuh seperti hujan. <short pause> Jeanne ikut turun ke parit pertahanan, menegakkan tangga kayu pertama ke dinding luar. <breath> Tepat saat ia memanjat, sebatang panah menembus celah zirah di atas bahunya."
+    },
+    {
+      "id": "S5",
+      "style": "quiet, heavy tension",
+      "text": "Ia terjatuh dan ditarik mundur. <long pause> Melihat sosok yang menggerakkan semangat mereka tumbang, barisan Prancis mulai goyah. Menjelang sore, para panglima bahkan bersiap menghentikan serangan."
+    },
+    {
+      "id": "S6",
+      "style": "determined, surging energy",
+      "text": "Namun beberapa jam kemudian, di balik asap mesiu dan langit yang mulai merah, panji putih berlogo bunga lili itu terangkat lagi. <short pause> Jeanne kembali ke garis depan. Pasukan Prancis langsung menyerbu ulang, sementara barisan Inggris mulai panik."
+    },
+    {
+      "id": "S7",
+      "style": "intense climax, crisp",
+      "text": "Warga lalu mendorong perahu penuh api hingga tepat di bawah jembatan kayu penghubung. <short pause> Saat komandan Inggris, William Glasdale, mencoba mundur ke menara utama, balok yang sudah hangus itu patah—menjatuhkan mereka ke sungai dengan zirah besi yang berat."
+    },
+    {
+      "id": "S8",
+      "style": "calm, resonant historical close",
+      "text": "Malam itu Les Tourelles jatuh. <long pause> Esok paginya, pasukan Inggris membongkar kemah dan meninggalkan Orléans—mengakhiri tujuh bulan pengepungan, sekaligus membalikkan arah Perang Seratus Tahun."
+    }
+  ]
+}

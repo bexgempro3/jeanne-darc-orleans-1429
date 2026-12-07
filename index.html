@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orléans 7 Mei 1429 — Jatuhnya Les Tourelles</title>
+  <style>
+    @font-face {
+      font-family: "Cinzel";
+      src: url("/assets/fonts/Cinzel.ttf") format("truetype");
+      font-weight: 100 900;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Plus Jakarta Sans";
+      src: url("/assets/fonts/PlusJakartaSans.ttf") format("truetype");
+      font-weight: 100 900;
+      font-display: swap;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html, body {
+      width: 1280px;
+      height: 720px;
+      overflow: hidden;
+      background: #14161D;
+    }
+    .stage {
+      position: relative;
+      width: 1280px;
+      height: 720px;
+    }
+    canvas {
+      position: absolute;
+      inset: 0;
+      width: 1280px;
+      height: 720px;
+      display: block;
+    }
+    #hud {
+      pointer-events: none;
+    }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "/node_modules/three/build/three.module.js",
+        "three/addons/": "/node_modules/three/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div class="stage">
+    <canvas id="gl"></canvas>
+    <canvas id="hud"></canvas>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

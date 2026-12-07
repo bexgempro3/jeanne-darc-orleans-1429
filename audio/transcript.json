@@ -1,0 +1,2227 @@
+{
+  "model": "whisper-large-v3",
+  "duration": 114.519998464,
+  "text": " Tujuh bulan dikepung pasukan Inggris, kota Orléans hampir kehabisan napas. Di ujung selatan jembatan Sungai Loire, berdiri benteng kembar Lé Tourelles, satu-satunya pintu keluar yang terkunci rapat. Dua hari sebelum serangan, seorang gadis 17 tahun bernama Jean d'Arc mengirim surat lewat anak panah yang ditembakkan ke pagar kayu benteng. Isinya sederhana, tinggalkan pengepungan atau dipaksa mundur. Komandan Inggris di dalamnya cuma tertawa. Subuh 7 Mei 1429, pasukan Perancis menyeberang ke sisi selatan sungai. Warga kota buru-buru menambah lengkung jembatan yang terputus memakai balok kayu seadanya, membuka jalur serbu langsung ke kaki benteng. Dari atas menara, anak panah busur silang jatuh seperti hujan. Jean ikut turun ke parit pertahanan, menegakkan tangga kayu pertama ke dinding luar. Tepat saat ia memanjat, sebatang panah menembus celah zirah di atas bahunya. Ia terjatuh dan ditarik mundur Melihat sosok yang menggerakkan semangat mereka tumbang Barisan Perancis mulai goyah Menjelang sore, para Panglima bahkan bersiap menghentikan serangan Namun, beberapa jam kemudian Di balik asap mesiu dan langit yang mulai merah Panji putih berlogo bunga lili itu terangkat lagi Jeanne kembali ke garis depan Pasukan Perancis langsung menyerbu ulang Sementara barisan Inggris mulai panik Warga lalu mendorong perahu penuh api hingga tepat di bawah jembatan kayu penghubung. Saat komandan Inggris, William Glasdale mencoba mundur ke menara utama, balok yang sudah hangus itu patah, menjatuhkan mereka ke sungai dengan zirah besi yang berat. Malam itu, L'Tourelle jatuh. Esok paginya, pasukan Inggris membongkar kemah dan meninggalkan Orléans. Mengakhiri tujuh bulan pengepungan sekaligus membalikan arah perang seratus tahun.",
+  "words": [
+    {
+      "word": "Tujuh",
+      "start": 0,
+      "end": 0.26
+    },
+    {
+      "word": "bulan",
+      "start": 0.26,
+      "end": 0.56
+    },
+    {
+      "word": "dikepung",
+      "start": 0.56,
+      "end": 0.96
+    },
+    {
+      "word": "pasukan",
+      "start": 0.96,
+      "end": 1.36
+    },
+    {
+      "word": "Inggris,",
+      "start": 1.36,
+      "end": 2.16
+    },
+    {
+      "word": "kota",
+      "start": 2.16,
+      "end": 2.3
+    },
+    {
+      "word": "Orléans",
+      "start": 2.3,
+      "end": 2.74
+    },
+    {
+      "word": "hampir",
+      "start": 2.74,
+      "end": 3.26
+    },
+    {
+      "word": "kehabisan",
+      "start": 3.26,
+      "end": 3.7
+    },
+    {
+      "word": "napas.",
+      "start": 3.7,
+      "end": 4.64
+    },
+    {
+      "word": "Di",
+      "start": 4.92,
+      "end": 5
+    },
+    {
+      "word": "ujung",
+      "start": 5,
+      "end": 5.28
+    },
+    {
+      "word": "selatan",
+      "start": 5.28,
+      "end": 5.7
+    },
+    {
+      "word": "jembatan",
+      "start": 5.7,
+      "end": 6.16
+    },
+    {
+      "word": "Sungai",
+      "start": 6.16,
+      "end": 6.4
+    },
+    {
+      "word": "Loire,",
+      "start": 6.4,
+      "end": 7.08
+    },
+    {
+      "word": "berdiri",
+      "start": 7.08,
+      "end": 7.5
+    },
+    {
+      "word": "benteng",
+      "start": 7.5,
+      "end": 7.92
+    },
+    {
+      "word": "kembar",
+      "start": 7.92,
+      "end": 8.3
+    },
+    {
+      "word": "Lé",
+      "start": 8.3,
+      "end": 8.56
+    },
+    {
+      "word": "Tourelles,",
+      "start": 8.56,
+      "end": 9.28
+    },
+    {
+      "word": "satu-satunya",
+      "start": 9.28,
+      "end": 9.92
+    },
+    {
+      "word": "pintu",
+      "start": 9.92,
+      "end": 10.24
+    },
+    {
+      "word": "keluar",
+      "start": 10.24,
+      "end": 10.6
+    },
+    {
+      "word": "yang",
+      "start": 10.6,
+      "end": 10.94
+    },
+    {
+      "word": "terkunci",
+      "start": 10.94,
+      "end": 11.48
+    },
+    {
+      "word": "rapat.",
+      "start": 11.48,
+      "end": 11.84
+    },
+    {
+      "word": "Dua",
+      "start": 13.06,
+      "end": 13.24
+    },
+    {
+      "word": "hari",
+      "start": 13.24,
+      "end": 13.42
+    },
+    {
+      "word": "sebelum",
+      "start": 13.42,
+      "end": 13.74
+    },
+    {
+      "word": "serangan,",
+      "start": 13.74,
+      "end": 14.52
+    },
+    {
+      "word": "seorang",
+      "start": 14.52,
+      "end": 14.8
+    },
+    {
+      "word": "gadis",
+      "start": 14.8,
+      "end": 15.12
+    },
+    {
+      "word": "17",
+      "start": 15.12,
+      "end": 15.52
+    },
+    {
+      "word": "tahun",
+      "start": 15.52,
+      "end": 15.88
+    },
+    {
+      "word": "bernama",
+      "start": 15.88,
+      "end": 16.32
+    },
+    {
+      "word": "Jean",
+      "start": 16.32,
+      "end": 16.56
+    },
+    {
+      "word": "d'Arc",
+      "start": 16.56,
+      "end": 16.8
+    },
+    {
+      "word": "mengirim",
+      "start": 16.8,
+      "end": 17.48
+    },
+    {
+      "word": "surat",
+      "start": 17.48,
+      "end": 17.82
+    },
+    {
+      "word": "lewat",
+      "start": 17.82,
+      "end": 18.14
+    },
+    {
+      "word": "anak",
+      "start": 18.14,
+      "end": 18.44
+    },
+    {
+      "word": "panah",
+      "start": 18.44,
+      "end": 18.82
+    },
+    {
+      "word": "yang",
+      "start": 18.82,
+      "end": 19.02
+    },
+    {
+      "word": "ditembakkan",
+      "start": 19.02,
+      "end": 19.64
+    },
+    {
+      "word": "ke",
+      "start": 19.64,
+      "end": 19.86
+    },
+    {
+      "word": "pagar",
+      "start": 19.86,
+      "end": 20.06
+    },
+    {
+      "word": "kayu",
+      "start": 20.06,
+      "end": 20.32
+    },
+    {
+      "word": "benteng.",
+      "start": 20.32,
+      "end": 21.22
+    },
+    {
+      "word": "Isinya",
+      "start": 21.38,
+      "end": 21.64
+    },
+    {
+      "word": "sederhana,",
+      "start": 21.64,
+      "end": 22.66
+    },
+    {
+      "word": "tinggalkan",
+      "start": 22.66,
+      "end": 23.24
+    },
+    {
+      "word": "pengepungan",
+      "start": 23.24,
+      "end": 23.82
+    },
+    {
+      "word": "atau",
+      "start": 23.82,
+      "end": 24.18
+    },
+    {
+      "word": "dipaksa",
+      "start": 24.18,
+      "end": 24.78
+    },
+    {
+      "word": "mundur.",
+      "start": 24.78,
+      "end": 25.56
+    },
+    {
+      "word": "Komandan",
+      "start": 25.8,
+      "end": 26.08
+    },
+    {
+      "word": "Inggris",
+      "start": 26.08,
+      "end": 26.44
+    },
+    {
+      "word": "di",
+      "start": 26.44,
+      "end": 26.6
+    },
+    {
+      "word": "dalamnya",
+      "start": 26.6,
+      "end": 27
+    },
+    {
+      "word": "cuma",
+      "start": 27,
+      "end": 27.58
+    },
+    {
+      "word": "tertawa.",
+      "start": 27.58,
+      "end": 28.64
+    },
+    {
+      "word": "Subuh",
+      "start": 28.16,
+      "end": 30.12
+    },
+    {
+      "word": "7",
+      "start": 30.12,
+      "end": 30.48
+    },
+    {
+      "word": "Mei",
+      "start": 30.48,
+      "end": 30.6
+    },
+    {
+      "word": "1429,",
+      "start": 30.6,
+      "end": 32.7
+    },
+    {
+      "word": "pasukan",
+      "start": 32.7,
+      "end": 32.92
+    },
+    {
+      "word": "Perancis",
+      "start": 32.92,
+      "end": 33.42
+    },
+    {
+      "word": "menyeberang",
+      "start": 33.42,
+      "end": 33.9
+    },
+    {
+      "word": "ke",
+      "start": 33.9,
+      "end": 34.16
+    },
+    {
+      "word": "sisi",
+      "start": 34.16,
+      "end": 34.36
+    },
+    {
+      "word": "selatan",
+      "start": 34.36,
+      "end": 34.7
+    },
+    {
+      "word": "sungai.",
+      "start": 34.7,
+      "end": 35.6
+    },
+    {
+      "word": "Warga",
+      "start": 35.78,
+      "end": 36
+    },
+    {
+      "word": "kota",
+      "start": 36,
+      "end": 36.44
+    },
+    {
+      "word": "buru-buru",
+      "start": 36.44,
+      "end": 36.98
+    },
+    {
+      "word": "menambah",
+      "start": 36.98,
+      "end": 37.44
+    },
+    {
+      "word": "lengkung",
+      "start": 37.44,
+      "end": 37.78
+    },
+    {
+      "word": "jembatan",
+      "start": 37.78,
+      "end": 38.18
+    },
+    {
+      "word": "yang",
+      "start": 38.18,
+      "end": 38.3
+    },
+    {
+      "word": "terputus",
+      "start": 38.3,
+      "end": 38.72
+    },
+    {
+      "word": "memakai",
+      "start": 38.72,
+      "end": 39.16
+    },
+    {
+      "word": "balok",
+      "start": 39.16,
+      "end": 39.44
+    },
+    {
+      "word": "kayu",
+      "start": 39.44,
+      "end": 39.78
+    },
+    {
+      "word": "seadanya,",
+      "start": 39.78,
+      "end": 40.82
+    },
+    {
+      "word": "membuka",
+      "start": 40.86,
+      "end": 41.12
+    },
+    {
+      "word": "jalur",
+      "start": 41.12,
+      "end": 41.48
+    },
+    {
+      "word": "serbu",
+      "start": 41.48,
+      "end": 41.78
+    },
+    {
+      "word": "langsung",
+      "start": 41.78,
+      "end": 42.22
+    },
+    {
+      "word": "ke",
+      "start": 42.22,
+      "end": 42.5
+    },
+    {
+      "word": "kaki",
+      "start": 42.5,
+      "end": 42.68
+    },
+    {
+      "word": "benteng.",
+      "start": 42.68,
+      "end": 43.1
+    },
+    {
+      "word": "Dari",
+      "start": 44.18,
+      "end": 44.38
+    },
+    {
+      "word": "atas",
+      "start": 44.38,
+      "end": 44.62
+    },
+    {
+      "word": "menara,",
+      "start": 44.62,
+      "end": 45.28
+    },
+    {
+      "word": "anak",
+      "start": 45.28,
+      "end": 45.44
+    },
+    {
+      "word": "panah",
+      "start": 45.44,
+      "end": 45.82
+    },
+    {
+      "word": "busur",
+      "start": 45.82,
+      "end": 46.14
+    },
+    {
+      "word": "silang",
+      "start": 46.14,
+      "end": 46.38
+    },
+    {
+      "word": "jatuh",
+      "start": 46.38,
+      "end": 46.9
+    },
+    {
+      "word": "seperti",
+      "start": 46.9,
+      "end": 47.32
+    },
+    {
+      "word": "hujan.",
+      "start": 47.32,
+      "end": 48.16
+    },
+    {
+      "word": "Jean",
+      "start": 48.28,
+      "end": 48.48
+    },
+    {
+      "word": "ikut",
+      "start": 48.48,
+      "end": 48.84
+    },
+    {
+      "word": "turun",
+      "start": 48.84,
+      "end": 49.16
+    },
+    {
+      "word": "ke",
+      "start": 49.16,
+      "end": 49.36
+    },
+    {
+      "word": "parit",
+      "start": 49.36,
+      "end": 49.5
+    },
+    {
+      "word": "pertahanan,",
+      "start": 49.5,
+      "end": 50.44
+    },
+    {
+      "word": "menegakkan",
+      "start": 50.44,
+      "end": 51
+    },
+    {
+      "word": "tangga",
+      "start": 51,
+      "end": 51.18
+    },
+    {
+      "word": "kayu",
+      "start": 51.18,
+      "end": 51.36
+    },
+    {
+      "word": "pertama",
+      "start": 51.36,
+      "end": 51.82
+    },
+    {
+      "word": "ke",
+      "start": 51.82,
+      "end": 52.04
+    },
+    {
+      "word": "dinding",
+      "start": 52.04,
+      "end": 52.3
+    },
+    {
+      "word": "luar.",
+      "start": 52.3,
+      "end": 53.16
+    },
+    {
+      "word": "Tepat",
+      "start": 53.3,
+      "end": 53.6
+    },
+    {
+      "word": "saat",
+      "start": 53.6,
+      "end": 53.86
+    },
+    {
+      "word": "ia",
+      "start": 53.86,
+      "end": 54.04
+    },
+    {
+      "word": "memanjat,",
+      "start": 54.04,
+      "end": 54.96
+    },
+    {
+      "word": "sebatang",
+      "start": 54.96,
+      "end": 55.24
+    },
+    {
+      "word": "panah",
+      "start": 55.24,
+      "end": 55.7
+    },
+    {
+      "word": "menembus",
+      "start": 55.7,
+      "end": 56.16
+    },
+    {
+      "word": "celah",
+      "start": 56.16,
+      "end": 56.5
+    },
+    {
+      "word": "zirah",
+      "start": 56.5,
+      "end": 56.92
+    },
+    {
+      "word": "di",
+      "start": 56.92,
+      "end": 57.2
+    },
+    {
+      "word": "atas",
+      "start": 57.2,
+      "end": 57.38
+    },
+    {
+      "word": "bahunya.",
+      "start": 57.38,
+      "end": 58.14
+    },
+    {
+      "word": "Ia",
+      "start": 58.88,
+      "end": 59.1
+    },
+    {
+      "word": "terjatuh",
+      "start": 59.1,
+      "end": 59.62
+    },
+    {
+      "word": "dan",
+      "start": 59.62,
+      "end": 60.02
+    },
+    {
+      "word": "ditarik",
+      "start": 60.02,
+      "end": 60.36
+    },
+    {
+      "word": "mundur",
+      "start": 60.36,
+      "end": 60.78
+    },
+    {
+      "word": "Melihat",
+      "start": 61.66,
+      "end": 61.98
+    },
+    {
+      "word": "sosok",
+      "start": 61.98,
+      "end": 62.46
+    },
+    {
+      "word": "yang",
+      "start": 62.46,
+      "end": 62.62
+    },
+    {
+      "word": "menggerakkan",
+      "start": 62.62,
+      "end": 63.16
+    },
+    {
+      "word": "semangat",
+      "start": 63.16,
+      "end": 63.52
+    },
+    {
+      "word": "mereka",
+      "start": 63.52,
+      "end": 63.78
+    },
+    {
+      "word": "tumbang",
+      "start": 63.78,
+      "end": 64.22
+    },
+    {
+      "word": "Barisan",
+      "start": 64.16,
+      "end": 64.94
+    },
+    {
+      "word": "Perancis",
+      "start": 64.94,
+      "end": 65.4
+    },
+    {
+      "word": "mulai",
+      "start": 65.4,
+      "end": 65.7
+    },
+    {
+      "word": "goyah",
+      "start": 65.7,
+      "end": 66.06
+    },
+    {
+      "word": "Menjelang",
+      "start": 66.9,
+      "end": 67.26
+    },
+    {
+      "word": "sore,",
+      "start": 67.26,
+      "end": 67.88
+    },
+    {
+      "word": "para",
+      "start": 67.88,
+      "end": 68.1
+    },
+    {
+      "word": "Panglima",
+      "start": 68.1,
+      "end": 68.5
+    },
+    {
+      "word": "bahkan",
+      "start": 68.5,
+      "end": 68.74
+    },
+    {
+      "word": "bersiap",
+      "start": 68.74,
+      "end": 69.16
+    },
+    {
+      "word": "menghentikan",
+      "start": 69.16,
+      "end": 69.8
+    },
+    {
+      "word": "serangan",
+      "start": 69.8,
+      "end": 70.28
+    },
+    {
+      "word": "Namun,",
+      "start": 71.06,
+      "end": 71.8
+    },
+    {
+      "word": "beberapa",
+      "start": 71.8,
+      "end": 72.22
+    },
+    {
+      "word": "jam",
+      "start": 72.22,
+      "end": 72.6
+    },
+    {
+      "word": "kemudian",
+      "start": 72.6,
+      "end": 73.16
+    },
+    {
+      "word": "Di",
+      "start": 73.02,
+      "end": 73.58
+    },
+    {
+      "word": "balik",
+      "start": 73.58,
+      "end": 73.78
+    },
+    {
+      "word": "asap",
+      "start": 73.78,
+      "end": 74.08
+    },
+    {
+      "word": "mesiu",
+      "start": 74.08,
+      "end": 74.4
+    },
+    {
+      "word": "dan",
+      "start": 74.4,
+      "end": 74.62
+    },
+    {
+      "word": "langit",
+      "start": 74.62,
+      "end": 75.06
+    },
+    {
+      "word": "yang",
+      "start": 75.06,
+      "end": 75.24
+    },
+    {
+      "word": "mulai",
+      "start": 75.24,
+      "end": 75.46
+    },
+    {
+      "word": "merah",
+      "start": 75.46,
+      "end": 75.92
+    },
+    {
+      "word": "Panji",
+      "start": 76.34,
+      "end": 76.74
+    },
+    {
+      "word": "putih",
+      "start": 76.74,
+      "end": 77.04
+    },
+    {
+      "word": "berlogo",
+      "start": 77.04,
+      "end": 77.44
+    },
+    {
+      "word": "bunga",
+      "start": 77.44,
+      "end": 77.8
+    },
+    {
+      "word": "lili",
+      "start": 77.8,
+      "end": 77.94
+    },
+    {
+      "word": "itu",
+      "start": 77.94,
+      "end": 78.18
+    },
+    {
+      "word": "terangkat",
+      "start": 78.18,
+      "end": 79.08
+    },
+    {
+      "word": "lagi",
+      "start": 79.08,
+      "end": 79.44
+    },
+    {
+      "word": "Jeanne",
+      "start": 79.94,
+      "end": 80.3
+    },
+    {
+      "word": "kembali",
+      "start": 80.3,
+      "end": 80.98
+    },
+    {
+      "word": "ke",
+      "start": 80.98,
+      "end": 81.18
+    },
+    {
+      "word": "garis",
+      "start": 81.18,
+      "end": 81.46
+    },
+    {
+      "word": "depan",
+      "start": 81.46,
+      "end": 81.84
+    },
+    {
+      "word": "Pasukan",
+      "start": 82.46,
+      "end": 82.84
+    },
+    {
+      "word": "Perancis",
+      "start": 82.84,
+      "end": 83.24
+    },
+    {
+      "word": "langsung",
+      "start": 83.24,
+      "end": 83.5
+    },
+    {
+      "word": "menyerbu",
+      "start": 83.5,
+      "end": 84.02
+    },
+    {
+      "word": "ulang",
+      "start": 84.02,
+      "end": 84.34
+    },
+    {
+      "word": "Sementara",
+      "start": 84.24,
+      "end": 84.98
+    },
+    {
+      "word": "barisan",
+      "start": 84.98,
+      "end": 85.28
+    },
+    {
+      "word": "Inggris",
+      "start": 85.28,
+      "end": 85.62
+    },
+    {
+      "word": "mulai",
+      "start": 85.62,
+      "end": 86.04
+    },
+    {
+      "word": "panik",
+      "start": 86.04,
+      "end": 86.36
+    },
+    {
+      "word": "Warga",
+      "start": 86.4,
+      "end": 87.66
+    },
+    {
+      "word": "lalu",
+      "start": 87.66,
+      "end": 87.84
+    },
+    {
+      "word": "mendorong",
+      "start": 87.84,
+      "end": 88.2
+    },
+    {
+      "word": "perahu",
+      "start": 88.2,
+      "end": 88.62
+    },
+    {
+      "word": "penuh",
+      "start": 88.62,
+      "end": 89.02
+    },
+    {
+      "word": "api",
+      "start": 89.02,
+      "end": 89.36
+    },
+    {
+      "word": "hingga",
+      "start": 89.36,
+      "end": 89.74
+    },
+    {
+      "word": "tepat",
+      "start": 89.74,
+      "end": 90.32
+    },
+    {
+      "word": "di",
+      "start": 90.32,
+      "end": 90.52
+    },
+    {
+      "word": "bawah",
+      "start": 90.52,
+      "end": 90.66
+    },
+    {
+      "word": "jembatan",
+      "start": 90.66,
+      "end": 91.06
+    },
+    {
+      "word": "kayu",
+      "start": 91.06,
+      "end": 91.44
+    },
+    {
+      "word": "penghubung.",
+      "start": 91.44,
+      "end": 92.38
+    },
+    {
+      "word": "Saat",
+      "start": 92.5,
+      "end": 92.64
+    },
+    {
+      "word": "komandan",
+      "start": 92.64,
+      "end": 92.94
+    },
+    {
+      "word": "Inggris,",
+      "start": 92.94,
+      "end": 93.52
+    },
+    {
+      "word": "William",
+      "start": 93.52,
+      "end": 93.82
+    },
+    {
+      "word": "Glasdale",
+      "start": 93.82,
+      "end": 94.22
+    },
+    {
+      "word": "mencoba",
+      "start": 94.22,
+      "end": 94.52
+    },
+    {
+      "word": "mundur",
+      "start": 94.52,
+      "end": 94.98
+    },
+    {
+      "word": "ke",
+      "start": 94.98,
+      "end": 95.14
+    },
+    {
+      "word": "menara",
+      "start": 95.14,
+      "end": 95.32
+    },
+    {
+      "word": "utama,",
+      "start": 95.32,
+      "end": 96.14
+    },
+    {
+      "word": "balok",
+      "start": 96.18,
+      "end": 96.4
+    },
+    {
+      "word": "yang",
+      "start": 96.4,
+      "end": 96.54
+    },
+    {
+      "word": "sudah",
+      "start": 96.54,
+      "end": 96.74
+    },
+    {
+      "word": "hangus",
+      "start": 96.74,
+      "end": 96.96
+    },
+    {
+      "word": "itu",
+      "start": 96.96,
+      "end": 97.2
+    },
+    {
+      "word": "patah,",
+      "start": 97.2,
+      "end": 98.42
+    },
+    {
+      "word": "menjatuhkan",
+      "start": 98.42,
+      "end": 98.88
+    },
+    {
+      "word": "mereka",
+      "start": 98.88,
+      "end": 99.08
+    },
+    {
+      "word": "ke",
+      "start": 99.08,
+      "end": 99.22
+    },
+    {
+      "word": "sungai",
+      "start": 99.22,
+      "end": 99.46
+    },
+    {
+      "word": "dengan",
+      "start": 99.46,
+      "end": 99.86
+    },
+    {
+      "word": "zirah",
+      "start": 99.86,
+      "end": 100.22
+    },
+    {
+      "word": "besi",
+      "start": 100.22,
+      "end": 100.52
+    },
+    {
+      "word": "yang",
+      "start": 100.52,
+      "end": 100.7
+    },
+    {
+      "word": "berat.",
+      "start": 100.7,
+      "end": 100.94
+    },
+    {
+      "word": "Malam",
+      "start": 101.92,
+      "end": 102.18
+    },
+    {
+      "word": "itu,",
+      "start": 102.18,
+      "end": 102.96
+    },
+    {
+      "word": "L'Tourelle",
+      "start": 102.96,
+      "end": 103.44
+    },
+    {
+      "word": "jatuh.",
+      "start": 103.44,
+      "end": 103.94
+    },
+    {
+      "word": "Esok",
+      "start": 104.94,
+      "end": 105.14
+    },
+    {
+      "word": "paginya,",
+      "start": 105.14,
+      "end": 106.06
+    },
+    {
+      "word": "pasukan",
+      "start": 106.06,
+      "end": 106.3
+    },
+    {
+      "word": "Inggris",
+      "start": 106.3,
+      "end": 106.62
+    },
+    {
+      "word": "membongkar",
+      "start": 106.62,
+      "end": 107.18
+    },
+    {
+      "word": "kemah",
+      "start": 107.18,
+      "end": 107.54
+    },
+    {
+      "word": "dan",
+      "start": 107.54,
+      "end": 107.9
+    },
+    {
+      "word": "meninggalkan",
+      "start": 107.9,
+      "end": 108.58
+    },
+    {
+      "word": "Orléans.",
+      "start": 108.58,
+      "end": 108.96
+    },
+    {
+      "word": "Mengakhiri",
+      "start": 109.62,
+      "end": 110.06
+    },
+    {
+      "word": "tujuh",
+      "start": 110.06,
+      "end": 110.34
+    },
+    {
+      "word": "bulan",
+      "start": 110.34,
+      "end": 110.58
+    },
+    {
+      "word": "pengepungan",
+      "start": 110.58,
+      "end": 111.22
+    },
+    {
+      "word": "sekaligus",
+      "start": 111.22,
+      "end": 111.86
+    },
+    {
+      "word": "membalikan",
+      "start": 111.86,
+      "end": 112.44
+    },
+    {
+      "word": "arah",
+      "start": 112.44,
+      "end": 112.8
+    },
+    {
+      "word": "perang",
+      "start": 112.8,
+      "end": 113.24
+    },
+    {
+      "word": "seratus",
+      "start": 113.24,
+      "end": 113.68
+    },
+    {
+      "word": "tahun.",
+      "start": 113.68,
+      "end": 114.02
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0,
+      "end": 4.16,
+      "text": " Tujuh bulan dikepung pasukan Inggris, kota Orléans hampir kehabisan napas.",
+      "tokens": [
+        50365,
+        314,
+        4579,
+        3232,
+        6493,
+        282,
+        1026,
+        330,
+        79,
+        1063,
+        1736,
+        22324,
+        25731,
+        861,
+        271,
+        11,
+        350,
+        5377,
+        1610,
+        29728,
+        599,
+        324,
+        2455,
+        347,
+        803,
+        7821,
+        14804,
+        9296,
+        296,
+        13,
+        50573
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.110633925,
+      "compression_ratio": 1.5360825,
+      "no_speech_prob": 0.029846191
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 4.88,
+      "end": 11.86,
+      "text": " Di ujung selatan jembatan Sungai Loire, berdiri benteng kembar Lé Tourelles, satu-satunya pintu keluar yang terkunci rapat.",
+      "tokens": [
+        50609,
+        8789,
+        344,
+        29773,
+        5851,
+        25649,
+        361,
+        443,
+        11980,
+        282,
+        24857,
+        1301,
+        441,
+        20378,
+        11,
+        5948,
+        67,
+        12988,
+        14075,
+        1501,
+        803,
+        2504,
+        289,
+        441,
+        526,
+        314,
+        44283,
+        19126,
+        11,
+        27679,
+        12,
+        82,
+        267,
+        27521,
+        23924,
+        84,
+        43365,
+        5581,
+        1796,
+        74,
+        11228,
+        5099,
+        267,
+        13,
+        50958
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.110633925,
+      "compression_ratio": 1.5360825,
+      "no_speech_prob": 0.029846191
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 13,
+      "end": 20.74,
+      "text": " Dua hari sebelum serangan, seorang gadis 17 tahun bernama Jean d'Arc mengirim surat lewat anak panah yang ditembakkan ke pagar kayu benteng.",
+      "tokens": [
+        51015,
+        413,
+        4398,
+        33264,
+        46122,
+        449,
+        816,
+        17017,
+        11,
+        369,
+        37909,
+        21318,
+        271,
+        3282,
+        34656,
+        272,
+        1248,
+        2404,
+        13854,
+        274,
+        6,
+        10683,
+        66,
+        15330,
+        37465,
+        1022,
+        267,
+        476,
+        44824,
+        38042,
+        2462,
+        545,
+        5581,
+        6176,
+        33748,
+        514,
+        5225,
+        803,
+        28024,
+        12446,
+        84,
+        14075,
+        1501,
+        13,
+        51402
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.110633925,
+      "compression_ratio": 1.5360825,
+      "no_speech_prob": 0.029846191
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 21.3,
+      "end": 25.08,
+      "text": " Isinya sederhana, tinggalkan pengepungan atau dipaksa mundur.",
+      "tokens": [
+        51430,
+        1119,
+        28507,
+        9643,
+        260,
+        39907,
+        11,
+        17922,
+        70,
+        667,
+        282,
+        280,
+        3032,
+        79,
+        1063,
+        282,
+        22823,
+        10460,
+        5461,
+        64,
+        23175,
+        374,
+        13,
+        51619
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.110633925,
+      "compression_ratio": 1.5360825,
+      "no_speech_prob": 0.029846191
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 25.76,
+      "end": 28.16,
+      "text": " Komandan Inggris di dalamnya cuma tertawa.",
+      "tokens": [
+        51653,
+        14286,
+        39762,
+        25731,
+        861,
+        271,
+        1026,
+        23063,
+        7457,
+        44630,
+        38726,
+        10449,
+        13,
+        51773
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.110633925,
+      "compression_ratio": 1.5360825,
+      "no_speech_prob": 0.029846191
+    },
+    {
+      "id": 5,
+      "seek": 2816,
+      "start": 28.16,
+      "end": 35.12,
+      "text": " Subuh 7 Mei 1429, pasukan Perancis menyeberang ke sisi selatan sungai.",
+      "tokens": [
+        50365,
+        8511,
+        3232,
+        1614,
+        34100,
+        3499,
+        11871,
+        11,
+        1736,
+        22324,
+        3026,
+        4463,
+        271,
+        1706,
+        1200,
+        607,
+        656,
+        803,
+        262,
+        8021,
+        5851,
+        25649,
+        18829,
+        1301,
+        13,
+        50713
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.067426,
+      "compression_ratio": 1.597786,
+      "no_speech_prob": 0.049316406
+    },
+    {
+      "id": 6,
+      "seek": 2816,
+      "start": 35.739998,
+      "end": 40.34,
+      "text": " Warga kota buru-buru menambah lengkung jembatan yang terputus memakai balok kayu seadanya,",
+      "tokens": [
+        50744,
+        3630,
+        3680,
+        350,
+        5377,
+        2779,
+        84,
+        12,
+        65,
+        8739,
+        1706,
+        2173,
+        545,
+        35044,
+        40100,
+        361,
+        443,
+        11980,
+        282,
+        5581,
+        1796,
+        2582,
+        301,
+        1334,
+        514,
+        1301,
+        3119,
+        453,
+        12446,
+        84,
+        369,
+        345,
+        8791,
+        11,
+        50974
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.067426,
+      "compression_ratio": 1.597786,
+      "no_speech_prob": 0.049316406
+    },
+    {
+      "id": 7,
+      "seek": 2816,
+      "start": 40.8,
+      "end": 43.14,
+      "text": " membuka jalur serbu langsung ke kaki benteng.",
+      "tokens": [
+        50997,
+        27942,
+        13599,
+        43089,
+        374,
+        816,
+        6021,
+        2265,
+        32052,
+        803,
+        350,
+        7421,
+        14075,
+        1501,
+        13,
+        51114
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.067426,
+      "compression_ratio": 1.597786,
+      "no_speech_prob": 0.049316406
+    },
+    {
+      "id": 8,
+      "seek": 2816,
+      "start": 44.16,
+      "end": 47.68,
+      "text": " Dari atas menara, anak panah busur silang jatuh seperti hujan.",
+      "tokens": [
+        51165,
+        413,
+        3504,
+        412,
+        296,
+        1706,
+        2419,
+        11,
+        38042,
+        2462,
+        545,
+        1255,
+        374,
+        3425,
+        656,
+        361,
+        267,
+        3232,
+        28693,
+        2137,
+        14763,
+        13,
+        51341
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.067426,
+      "compression_ratio": 1.597786,
+      "no_speech_prob": 0.049316406
+    },
+    {
+      "id": 9,
+      "seek": 2816,
+      "start": 47.68,
+      "end": 52.68,
+      "text": " Jean ikut turun ke parit pertahanan, menegakkan tangga kayu pertama ke dinding luar.",
+      "tokens": [
+        51341,
+        13854,
+        4320,
+        325,
+        3243,
+        409,
+        803,
+        971,
+        270,
+        13269,
+        21436,
+        282,
+        11,
+        1706,
+        1146,
+        514,
+        5225,
+        10266,
+        3680,
+        12446,
+        84,
+        49109,
+        803,
+        274,
+        9245,
+        10438,
+        289,
+        13,
+        51591
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.067426,
+      "compression_ratio": 1.597786,
+      "no_speech_prob": 0.049316406
+    },
+    {
+      "id": 10,
+      "seek": 2816,
+      "start": 53.219997,
+      "end": 57.8,
+      "text": " Tepat saat ia memanjat, sebatang panah menembus celah zirah di atas bahunya.",
+      "tokens": [
+        51618,
+        314,
+        595,
+        267,
+        23369,
+        20721,
+        1334,
+        282,
+        44254,
+        11,
+        369,
+        11980,
+        656,
+        2462,
+        545,
+        1706,
+        443,
+        21441,
+        9277,
+        545,
+        710,
+        347,
+        545,
+        1026,
+        412,
+        296,
+        12913,
+        27521,
+        13,
+        51847
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.067426,
+      "compression_ratio": 1.597786,
+      "no_speech_prob": 0.049316406
+    },
+    {
+      "id": 11,
+      "seek": 5816,
+      "start": 58.16,
+      "end": 60.82,
+      "text": " Ia terjatuh dan ditarik mundur",
+      "tokens": [
+        50365,
+        286,
+        64,
+        1796,
+        44254,
+        3232,
+        3277,
+        274,
+        3981,
+        1035,
+        23175,
+        374,
+        50498
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.09068059,
+      "compression_ratio": 1.6496063,
+      "no_speech_prob": 0.04949951
+    },
+    {
+      "id": 12,
+      "seek": 5816,
+      "start": 60.82,
+      "end": 64.26,
+      "text": " Melihat sosok yang menggerakkan semangat mereka tumbang",
+      "tokens": [
+        50498,
+        7375,
+        41650,
+        27226,
+        453,
+        5581,
+        15330,
+        1321,
+        514,
+        5225,
+        4361,
+        656,
+        267,
+        23171,
+        42994,
+        656,
+        50670
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.09068059,
+      "compression_ratio": 1.6496063,
+      "no_speech_prob": 0.04949951
+    },
+    {
+      "id": 13,
+      "seek": 5816,
+      "start": 64.26,
+      "end": 66.1,
+      "text": " Barisan Perancis mulai goyah",
+      "tokens": [
+        50670,
+        4156,
+        14804,
+        3026,
+        4463,
+        271,
+        14077,
+        1301,
+        352,
+        42534,
+        50762
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.09068059,
+      "compression_ratio": 1.6496063,
+      "no_speech_prob": 0.04949951
+    },
+    {
+      "id": 14,
+      "seek": 5816,
+      "start": 66.1,
+      "end": 70.32,
+      "text": " Menjelang sore, para Panglima bahkan bersiap menghentikan serangan",
+      "tokens": [
+        50762,
+        6685,
+        73,
+        338,
+        656,
+        22468,
+        11,
+        1690,
+        49499,
+        4197,
+        64,
+        12913,
+        5225,
+        32147,
+        72,
+        569,
+        15330,
+        71,
+        317,
+        16048,
+        816,
+        17017,
+        50973
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.09068059,
+      "compression_ratio": 1.6496063,
+      "no_speech_prob": 0.04949951
+    },
+    {
+      "id": 15,
+      "seek": 5816,
+      "start": 70.32,
+      "end": 73.18,
+      "text": " Namun, beberapa jam kemudian",
+      "tokens": [
+        50973,
+        10684,
+        409,
+        11,
+        40069,
+        7961,
+        7872,
+        803,
+        31916,
+        952,
+        51116
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.09068059,
+      "compression_ratio": 1.6496063,
+      "no_speech_prob": 0.04949951
+    },
+    {
+      "id": 16,
+      "seek": 5816,
+      "start": 73.18,
+      "end": 75.979996,
+      "text": " Di balik asap mesiu dan langit yang mulai merah",
+      "tokens": [
+        51116,
+        8789,
+        3119,
+        1035,
+        382,
+        569,
+        3813,
+        5951,
+        3277,
+        2265,
+        270,
+        5581,
+        14077,
+        1301,
+        3551,
+        545,
+        51256
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.09068059,
+      "compression_ratio": 1.6496063,
+      "no_speech_prob": 0.04949951
+    },
+    {
+      "id": 17,
+      "seek": 5816,
+      "start": 75.979996,
+      "end": 79.5,
+      "text": " Panji putih berlogo bunga lili itu terangkat lagi",
+      "tokens": [
+        51256,
+        7557,
+        4013,
+        829,
+        4247,
+        5948,
+        38212,
+        50045,
+        64,
+        375,
+        2081,
+        9032,
+        1796,
+        656,
+        20876,
+        17742,
+        51432
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.09068059,
+      "compression_ratio": 1.6496063,
+      "no_speech_prob": 0.04949951
+    },
+    {
+      "id": 18,
+      "seek": 5816,
+      "start": 79.5,
+      "end": 81.86,
+      "text": " Jeanne kembali ke garis depan",
+      "tokens": [
+        51432,
+        2588,
+        12674,
+        803,
+        2504,
+        5103,
+        803,
+        3691,
+        271,
+        1367,
+        282,
+        51550
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.09068059,
+      "compression_ratio": 1.6496063,
+      "no_speech_prob": 0.04949951
+    },
+    {
+      "id": 19,
+      "seek": 5816,
+      "start": 81.86,
+      "end": 84.38,
+      "text": " Pasukan Perancis langsung menyerbu ulang",
+      "tokens": [
+        51550,
+        14199,
+        22324,
+        3026,
+        4463,
+        271,
+        2265,
+        32052,
+        1706,
+        7224,
+        6021,
+        20352,
+        656,
+        51676
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.09068059,
+      "compression_ratio": 1.6496063,
+      "no_speech_prob": 0.04949951
+    },
+    {
+      "id": 20,
+      "seek": 5816,
+      "start": 84.38,
+      "end": 86.4,
+      "text": " Sementara barisan Inggris mulai panik",
+      "tokens": [
+        51676,
+        318,
+        1712,
+        2419,
+        2159,
+        14804,
+        25731,
+        861,
+        271,
+        14077,
+        1301,
+        2462,
+        1035,
+        51777
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.09068059,
+      "compression_ratio": 1.6496063,
+      "no_speech_prob": 0.04949951
+    },
+    {
+      "id": 21,
+      "seek": 8640,
+      "start": 86.4,
+      "end": 91.9,
+      "text": " Warga lalu mendorong perahu penuh api hingga tepat di bawah jembatan kayu penghubung.",
+      "tokens": [
+        50365,
+        3630,
+        3680,
+        287,
+        4929,
+        31161,
+        284,
+        556,
+        680,
+        12156,
+        3435,
+        3232,
+        1882,
+        72,
+        24895,
+        3680,
+        535,
+        11584,
+        1026,
+        40463,
+        545,
+        361,
+        443,
+        11980,
+        282,
+        12446,
+        84,
+        17289,
+        71,
+        836,
+        1063,
+        13,
+        50640
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.13873589,
+      "compression_ratio": 1.5587189,
+      "no_speech_prob": 0.017791748
+    },
+    {
+      "id": 22,
+      "seek": 8640,
+      "start": 92.48,
+      "end": 95.700005,
+      "text": " Saat komandan Inggris, William Glasdale mencoba mundur ke menara utama,",
+      "tokens": [
+        50669,
+        6299,
+        267,
+        5207,
+        39762,
+        25731,
+        861,
+        271,
+        11,
+        6740,
+        460,
+        7743,
+        30534,
+        1706,
+        66,
+        19481,
+        23175,
+        374,
+        803,
+        1706,
+        2419,
+        2839,
+        2404,
+        11,
+        50830
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.13873589,
+      "compression_ratio": 1.5587189,
+      "no_speech_prob": 0.017791748
+    },
+    {
+      "id": 23,
+      "seek": 8640,
+      "start": 96.12,
+      "end": 101,
+      "text": " balok yang sudah hangus itu patah, menjatuhkan mereka ke sungai dengan zirah besi yang berat.",
+      "tokens": [
+        50851,
+        3119,
+        453,
+        5581,
+        24940,
+        3967,
+        301,
+        9032,
+        1947,
+        545,
+        11,
+        1706,
+        44254,
+        3232,
+        5225,
+        23171,
+        803,
+        18829,
+        1301,
+        13877,
+        710,
+        347,
+        545,
+        4097,
+        72,
+        5581,
+        5948,
+        267,
+        13,
+        51095
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.13873589,
+      "compression_ratio": 1.5587189,
+      "no_speech_prob": 0.017791748
+    },
+    {
+      "id": 24,
+      "seek": 8640,
+      "start": 101.9,
+      "end": 103.98,
+      "text": " Malam itu, L'Tourelle jatuh.",
+      "tokens": [
+        51140,
+        5746,
+        335,
+        9032,
+        11,
+        441,
+        6,
+        51,
+        44283,
+        2447,
+        361,
+        267,
+        3232,
+        13,
+        51244
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.13873589,
+      "compression_ratio": 1.5587189,
+      "no_speech_prob": 0.017791748
+    },
+    {
+      "id": 25,
+      "seek": 8640,
+      "start": 104.9,
+      "end": 108.98,
+      "text": " Esok paginya, pasukan Inggris membongkar kemah dan meninggalkan Orléans.",
+      "tokens": [
+        51290,
+        2313,
+        453,
+        11812,
+        28507,
+        11,
+        1736,
+        22324,
+        25731,
+        861,
+        271,
+        27942,
+        556,
+        12303,
+        803,
+        76,
+        545,
+        3277,
+        46890,
+        70,
+        667,
+        282,
+        1610,
+        29728,
+        599,
+        13,
+        51494
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.13873589,
+      "compression_ratio": 1.5587189,
+      "no_speech_prob": 0.017791748
+    },
+    {
+      "id": 26,
+      "seek": 8640,
+      "start": 109.22,
+      "end": 114.06,
+      "text": " Mengakhiri tujuh bulan pengepungan sekaligus membalikan arah perang seratus tahun.",
+      "tokens": [
+        51506,
+        29090,
+        14532,
+        12988,
+        2604,
+        73,
+        3232,
+        6493,
+        282,
+        280,
+        3032,
+        79,
+        1063,
+        282,
+        17215,
+        304,
+        328,
+        301,
+        1334,
+        2645,
+        16048,
+        15186,
+        71,
+        680,
+        656,
+        816,
+        37926,
+        34656,
+        13,
+        51748
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.13873589,
+      "compression_ratio": 1.5587189,
+      "no_speech_prob": 0.017791748
+    }
+  ]
+}
